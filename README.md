@@ -25,7 +25,6 @@ Este é um projeto da minha trilha de estudos em JavaScript. Trata-se de uma cal
 
 ## 🔗 Acesse o Projeto
 
- **GitHub Pages**.
 
 ## 👩‍💻 Autora
 
