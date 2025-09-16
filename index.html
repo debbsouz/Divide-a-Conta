@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Gorjeta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator-container">
+        <h1>Divide a Conta</h1>
+
+        <div class="inputs-section">
+            <div class="input-group">
+                <label for="bill-amount">Valor da Conta</label>
+                <input type="number" id="bill-amount" placeholder="0.00">
+            </div>
+
+            <div class="input-group">
+                <label>Selecione a Gorjeta %</label>
+                <div class="tip-buttons">
+                    <button class="tip-btn">5%</button>
+                    <button class="tip-btn">10%</button>
+                    <button class="tip-btn active">15%</button> 
+                    <button class="tip-btn">25%</button>
+                    <button class="tip-btn">50%</button>
+                    <input type="number" id="custom-tip" placeholder="Outro">
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="people-count">Número de Pessoas</label>
+                <input type="number" id="people-count" placeholder="1">
+            </div>
+        </div>
+
+        <div class="results-section">
+            <div class="result-item">
+                <div class="result-label">
+                    <p>Gorjeta</p>
+                    <span>/ pessoa</span>
+                </div>
+                <div class="result-value" id="tip-per-person">R$0.00</div>
+            </div>
+
+            <div class="result-item">
+                <div class="result-label">
+                    <p>Total</p>
+                    <span>/ pessoa</span>
+                </div>
+                <div class="result-value" id="total-per-person">R$0.00</div>
+            </div>
+
+            <button id="reset-btn">LIMPAR</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
