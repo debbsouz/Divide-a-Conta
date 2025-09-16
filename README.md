@@ -25,6 +25,7 @@ Este é um projeto da minha trilha de estudos em JavaScript. Trata-se de uma cal
 
 ## 🔗 Acesse o Projeto
 
+Você pode testar a calculadora em funcionamento através deste link: **[Acesse a Calculadora Ao Vivo!](https://debbsouz.github.io/Divide-a-Conta/)**
 
 ## 👩‍💻 Autora
 
